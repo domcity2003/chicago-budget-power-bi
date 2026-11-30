@@ -1,10 +1,22 @@
 # Chicago FY2025 General Fund budget variance
 
-Chicago recorded $5.690 billion in FY2025 General Fund budgetary expenditures against a $5.889 billion final budget, $199.2 million below budget (3.4%). Police exceeded its budget by $162.6 million and Fire by $62.4 million.
+**Chicago finished FY2025 $199.2 million under its General Fund budget.** Police and Fire still came in $162.6 million and $62.4 million over budget, respectively.
 
-Open **Chicago Budget.pbip** with Power BI Desktop. The overview filters totals and the department table by function. The **Line items** page filters by department and shows the page number in the audit for each entry. If the model opens without cached data, select **Refresh now** and save the project. The dataset is embedded in the project, so refresh requires no network connection.
+[Open the Power BI project](Chicago%20Budget.pbip) · [Setup](#open-the-report) · [Source data](chicago-fy2025-general-fund.csv)
 
-[General Fund overview preview](previews/FY2025%20General%20Fund.png) · [Line-item preview](previews/Line%20items.png)
+![Power BI General Fund overview showing Chicago's $5.889 billion final budget, $5.690 billion actual expenditures, and department budget variances.](previews/FY2025%20General%20Fund.png)
+
+*General Fund overview. Filter by function to compare budget and actuals across departments.*
+
+### Trace a variance to the audit
+
+![Power BI line-item table showing that Chicago Police personnel services were $120.3 million over budget, with audit page 148 beside the entry.](previews/Line%20items.png)
+
+*Line items. Select a department, then use the audit page number to verify the source entry.*
+
+## Open the report
+
+Clone the repo or download and extract its ZIP. Open **Chicago Budget.pbip** in Power BI Desktop on Windows. If the model opens without cached data, select **Refresh now** and save the project. The embedded data can refresh offline.
 
 ## Data and calculations
 
