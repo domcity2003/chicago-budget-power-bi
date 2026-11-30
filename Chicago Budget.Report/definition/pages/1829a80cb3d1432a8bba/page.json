@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "1829a80cb3d1432a8bba",
+  "displayName": "Line items",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

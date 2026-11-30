@@ -1,0 +1,5 @@
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+**/.pbi/
+__pycache__/
+.venv/

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "0adf9cb57d7e4e890004",
+  "position": {
+    "x": 24,
+    "y": 114,
+    "width": 1232,
+    "height": 122,
+    "z": 4000,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Budget Lines"
+                    }
+                  },
+                  "Property": "Final Budget USD"
+                }
+              },
+              "queryRef": "Budget Lines.Final Budget USD",
+              "nativeQueryRef": "Final Budget USD",
+              "displayName": "Final budget"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Budget Lines"
+                    }
+                  },
+                  "Property": "Actual USD"
+                }
+              },
+              "queryRef": "Budget Lines.Actual USD",
+              "nativeQueryRef": "Actual USD",
+              "displayName": "Actuals"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Budget Lines"
+                    }
+                  },
+                  "Property": "Variance USD"
+                }
+              },
+              "queryRef": "Budget Lines.Variance USD",
+              "nativeQueryRef": "Variance USD",
+              "displayName": "Variance"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Budget Lines"
+                    }
+                  },
+                  "Property": "Variance %"
+                }
+              },
+              "queryRef": "Budget Lines.Variance %",
+              "nativeQueryRef": "Variance %",
+              "displayName": "Variance %"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
